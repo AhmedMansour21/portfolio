@@ -1,79 +1,121 @@
 {
   "$schema": "./content.schema.json",
   "language": "en",
-  "name": "Ada Example",
-  "headline": "Frontend developer who likes fast, accessible web pages",
-  "photo": {
-    "src": "assets/avatar.svg",
-    "alt": "Ada Example's avatar: a simple drawing of a head and shoulders in two shades of grey"
-  },
-  "pitch": "I build small, fast websites that everyone can use, and I explain every choice in plain words.",
-  "highlights": [
-    { "text": "Every page I look after scores 100 for accessibility in Lighthouse" },
-    { "text": "Five years of teaching maths: I make technical choices easy to follow" },
-    { "text": "Two open-source projects on GitHub", "url": "https://github.com/octocat" }
-  ],
+  "name": "Ahmed Mansour",
+  "headline": "ASP.NET Developer",
+  "pitch": "I connect business requirements with technical solutions, from system analysis and architecture to databases, APIs, and full-stack delivery.",
   "availability": {
-    "text": "Open to junior frontend roles from January 2027.",
+    "text": "Open to new software engineering roles and connecting with the community.",
     "actionLabel": "Write to me",
-    "actionUrl": "mailto:ada@example.com"
+    "actionUrl": "mailto:aboahmedmansourpop@gmail.com"
   },
-  "location": { "city": "Milan", "country": "Italy", "timeZone": "Europe/Rome" },
+  "location": {
+    "city": "Cairo",
+    "country": "Egypt",
+    "timeZone": "Africa/Cairo"
+  },
   "languages": [
-    { "name": "English", "level": "native" },
-    { "name": "Italian", "level": "B2" }
+    { "name": "Arabic", "level": "native" },
+    { "name": "English", "level": "B2" }
   ],
   "bio": [
-    "I build small, fast websites and the tools around them. Before I wrote code, I taught maths, so I still enjoy explaining things simply.",
-    "This is a sample portfolio of a fictional person. Replace it with your own story."
+    "I'm an engineer who sees software beyond the code. I connect business requirements with technical solutions, bringing together system analysis, architectural design, database engineering, and full-stack development to deliver complete software products.",
+    "From understanding how a business operates and identifying the impact of its requirements to designing systems, building APIs and user interfaces, and supporting applications in production, I approach software development as an end-to-end engineering process rather than just a coding task."
   ],
   "projects": [
     {
-      "title": "Tide Tables",
-      "description": "A tiny web app that shows today's tides for a chosen harbour, built with plain HTML, CSS and JavaScript.",
-      "github": "https://github.com/octocat/Hello-World"
+      "title": "NN Image Classifier",
+      "description": "Deep neural network image classifier built with Python and TensorFlow using Conv2D, MaxPool, and Dense layers.",
+      "github": "https://github.com/AhmedMansour21/NN-image-classifier"
     },
     {
-      "title": "Reading Log",
-      "description": "A static site that lists the books I read, generated from one JSON file.",
-      "github": "https://github.com/octocat/Spoon-Knife",
-      "url": "https://octocat.github.io/Spoon-Knife/"
+      "title": "ML for Bank Decision Making",
+      "description": "Binary classification pipeline in Python using Pandas and scikit-learn (SVM, KNN, Naive Bayes, Decision Tree, Random Forest, Logistic Regression) with over-/under-sampling and confusion-matrix evaluation.",
+      "github": "https://github.com/AhmedMansour21/ML_Binary_Classification"
+    },
+    {
+      "title": "Gallery-Farida",
+      "description": "Multi-tab desktop CRUD application built with C#, .NET Framework, Microsoft SQL Server, and ADO.NET.",
+      "github": "https://github.com/AhmedMansour21/Gallery-Farida"
     }
   ],
   "links": [
-    { "label": "GitHub", "url": "https://github.com/octocat" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ada-example" },
-    { "label": "Email", "url": "mailto:ada@example.com" }
+    { "label": "GitHub", "url": "https://github.com/AhmedMansour21" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ahmed-mansour-a280b7201/" },
+    { "label": "Email", "url": "mailto:aboahmedmansourpop@gmail.com" }
   ],
   "cv": {
     "experience": [
       {
-        "role": "Junior Frontend Developer",
-        "organization": "Example Studio",
-        "start": "2024",
+        "role": "Software Engineer",
+        "organization": "Best Top Systems For Integrated Solutions",
+        "start": "2025-03",
         "end": "present",
-        "summary": "Build and maintain marketing sites; brought every page to a Lighthouse accessibility score of 100."
+        "summary": "System Analyst and Backend Developer: authored Technical Design Documents, Solution Architecture, ERD/UML diagrams, and issue logs; built layered C# / .NET backends with Repository, Unit of Work, Dependency Injection, EF Core Fluent API migrations, normalized SQL schemas, and Swagger/Postman API docs."
       },
       {
-        "role": "Maths Teacher",
-        "organization": "Example Secondary School",
-        "start": "2019",
-        "end": "2024",
-        "summary": "Taught maths to students aged 11 to 16 and ran the after-school coding club."
+        "role": "System Admin",
+        "organization": "Military Service",
+        "start": "2024-03",
+        "end": "2025-02",
+        "summary": "Managed Active Directory accounts, organizational units, and group policies; configured shared folder permissions and administered web applications on IIS and Apache servers."
+      },
+      {
+        "role": "ASP.NET Backend Intern",
+        "organization": "Best Top Systems For Integrated Solutions",
+        "start": "2022-08",
+        "end": "2024-01",
+        "summary": "Developed and maintained backend APIs with ASP.NET and SQL Server, and maintained, debugged, and optimized the desktop ERP system."
       }
     ],
     "education": [
       {
-        "title": "Web Development Bootcamp",
-        "organization": "Example Academy",
+        "title": "BSc in Computer Science (Grade: Very Good)",
+        "organization": "Benha University",
         "year": "2023"
-      },
-      {
-        "title": "BSc Mathematics",
-        "organization": "Example University",
-        "year": "2018"
       }
     ],
-    "skills": ["HTML", "CSS", "JavaScript", "Accessibility", "Git"]
-  }
+    "skills": [
+      "Python",
+      "Java",
+      "C#",
+      "C++",
+      "Rust",
+      "TypeScript",
+      "SQL",
+      "ASP.NET",
+      "Entity Framework",
+      "ADO.NET",
+      "Angular",
+      "Git",
+      "Toad",
+      "SQL Server Management Studio",
+      "MongoDB",
+      "GraphQL",
+      "MS Office",
+      "Linux",
+      "Windows Server",
+      "Visual Studio",
+      "VS Code",
+      "Problem Solving",
+      "Time Management",
+      "Teamwork",
+      "Communication Skills"
+    ]
+  },
+  "builtAt": {
+    "event": "DevFest Cairo '26",
+    "date": "2026-12-19"
+  },
+  "events": [
+    {
+      "name": "DevFest Cairo '26",
+      "date": "2026-12-19",
+      "city": "Cairo",
+      "role": "attendee",
+      "sessions": [
+        { "type": "workshop", "title": "AI-Native Web Development, Hands-On" }
+      ]
+    }
+  ]
 }
