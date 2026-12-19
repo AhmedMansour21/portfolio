@@ -1,13 +1,13 @@
 # Design brief
 
-Source: the default brief that ships with the template (no Stitch design).
-Mood: calm, warm, precise. A quiet page like a well-set book: the person's words and work come first, not the decoration.
+Source: the interview, without Stitch
+Mood: curious, attractive, simple. A quiet page like a well-set book: the person's words and work come first, not the decoration.
 
 ## Style
 
 - Style: Classic.
-- Feel: calm, warm, precise.
-- Personal detail: none. The default design has no personal detail; the Designer's interview gives you yours.
+- Feel: curious, attractive, simple.
+- Personal detail: a faint dot-grid background pattern behind the header, a quiet nod to computers.
 - Motion: almost none. When the visitor prefers reduced motion, nothing moves.
 
 ## Colours
@@ -18,7 +18,7 @@ Mood: calm, warm, precise. A quiet page like a well-set book: the person's words
 | surface | #eee7dc | #26201c | the photo's backdrop, the rare box |
 | text | #231e1a | #eee6dc | headings and body text |
 | muted | #675c52 | #b3a698 | headline under the name, dates, captions, hairlines |
-| accent | #a8402f | #f0937d | links, focus ring: ink red |
+| accent | #6f5338 | #d4b996 | links, focus ring: dark beige |
 | on-accent | #ffffff | #1b1714 | text on an accent-coloured button |
 
 ## Type
@@ -58,6 +58,7 @@ Mood: calm, warm, precise. A quiet page like a well-set book: the person's words
 ## Sections
 
 1. `bio`: the name, the headline and the bio.
-2. `projects`: the sample person looks for a job, so the projects lead.
-3. `links`: GitHub, LinkedIn and email.
-4. `cv`: experience, education and skills.
+2. `projects`: Ahmed is looking for a new software engineering role, so the projects lead.
+3. `events`: DevFest Cairo '26 workshop, connecting with the tech community.
+4. `links`: GitHub, LinkedIn and email.
+5. `cv`: experience, education and skills.
